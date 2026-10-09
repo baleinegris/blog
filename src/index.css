@@ -37,6 +37,10 @@ body {
   min-height: 100vh;
 }
 
+#root {
+  width: 100%;
+}
+
 h1 {
   font-size: 3.2em;
   line-height: 1.1;
@@ -115,6 +119,27 @@ ul {
 li {
   margin: 0.5rem 0;
   display: list-item;
+}
+
+/* job blurbs on the homepage timeline are rendered as markdown */
+.timeline-blurb p {
+    margin: 0 0 0.5rem;
+}
+
+.timeline-blurb ul {
+    margin: 0.5rem 0;
+    padding-left: 1.25rem;
+    /* keeps bullets from overlapping the floated image */
+    display: flow-root;
+}
+
+.timeline-blurb li {
+    margin: 0.25rem 0;
+}
+
+.timeline-blurb a {
+    color: #60a5fa; /* blue-400 */
+    text-decoration: underline;
 }
 
 .markdown-content a {

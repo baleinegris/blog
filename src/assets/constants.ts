@@ -33,6 +33,67 @@ export const ProjectsBlurb: ContentWithLinks = {
   }
 }
 
+export const jobs = [
+  {
+    company: "University of Toronto",
+    title: "Computational Biology Researcher (Professor Artem Babaian)",
+    dates: "Sept 2026 - Present",
+    img: `${import.meta.env.BASE_URL}uoft.jpg`,
+    blurb: "Working with Professor Artem Babaian on mining planetary-scale metagenomic data for scientifically interesting findings. ",
+  },
+  {
+    company: "University of Toronto",
+    title: "Teaching Assistant (STA130)",
+    dates: "Sept 2026 - Present",
+    img: `${import.meta.env.BASE_URL}uoft.jpg`,
+    blurb: "TA for STA130, a first-year intro to data science course. I Lead tutorials, host office hours, grade assignments, and invigilate exams.",
+  },
+  {
+    company: "University of Toronto",
+    title: "Research Assistant (Professor Rohan Alexander)",
+    dates: "May 2026 - Present",
+    img: `${import.meta.env.BASE_URL}uoft.jpg`,
+    blurb: `Authored two papers over the summer of 2026:
+
+    - *Correcting Mode Collapse in Silicon Sampling with Semantic Similarity Rating*: A paper on improving the diversity of LLM-generated political science data, in review at Political Analysis.
+    - *GardenBench: A lightweight, daily evaluation of LLM capabilities*: A paper on a new benchmark for frontier LLMs, ran daily to measure variance and degradation of performance.
+    
+    Working on an additional paper studying *in silico* survey design, seeing whether we can use LLM data to improve surveys before sending them out.
+    `,
+  },
+  {
+    company: "iGEM Toronto",
+    title: "Dry Lab Researcher",
+    dates: "March 2026 - Present",
+    img: `${import.meta.env.BASE_URL}igem.png`,
+    blurb: `Working on the dry lab team for iGEM Toronto 2026, using computational methods to find ultra-efficient plastic-degrading enzymes.
+  
+    - Embedded ~60K protein sequences using the ESMC Protein Language Model, UMAPed to 2D to build an interactive map of protein space, and study clustering by CATH domains.
+    - Created a poster and represented the team at the UofT Microplastics Conference, presenting our work to visiting microplastics researchers, and winning the Best Poster Overall award. `,
+  },
+  {
+    company: "Investigative Journalism Foundation",
+    title: "R&D Associate",
+    dates: "May 2026 - Aug 2026",
+    img: `${import.meta.env.BASE_URL}ijf.png`,
+    blurb: "Research internship at the Investigative Journalism Foundation.",
+  },
+  {
+    company: "University of Toronto",
+    title: "Research Assistant (Professor Alice Gao)",
+    dates: "May 2025 - Feb 2026",
+    img: `${import.meta.env.BASE_URL}uoft.jpg`,
+    blurb: "Research assistantship under Professor Alice Gao. Worked on 2 projects, including a paper on academic procrastination interventions.",
+  },
+  {
+    company: "Taja Health Technologies",
+    title: "Software Engineer Intern",
+    dates: "May 2025 - Aug 2025",
+    img: `${import.meta.env.BASE_URL}taja.jpg`,
+    blurb: "Software engineering internship at Taja Health Technologies.",
+  },
+]
+
 export const papers = [
   {
     name: "Correcting Mode Collapse in Silicon Sampling with Semantic Similarity Rating",

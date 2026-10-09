@@ -1,11 +1,13 @@
 import { IntroBlurb } from '../../../assets/constants';
 import { interpolateTextWithLinks } from '../../../util/textInterpolation.tsx';
 import { Link } from 'react-router-dom';
+import Timeline from './Timeline';
 
 export default function Homepage() {
     const introText = interpolateTextWithLinks(IntroBlurb);
     return (
-        <div className='flex flex-row justify-between gap-4'>
+        <div className='flex flex-col'>
+        <div className='flex flex-row justify-between items-center gap-4 min-h-screen'>
         <div className="flex flex-col items-left justify-center ml-8 w-[50%] mr-4">
             <h1 className="text-4xl font-bold mb-4">Welcome to Baleinegris's Blog</h1>
             <p className="text-lg mb-8">{introText}</p>
@@ -19,6 +21,8 @@ export default function Homepage() {
             </div>
         </div>
         <img src={`${import.meta.env.BASE_URL}baleinegris-logo.png`} className='hidden md:block rounded-4xl glowing mr-4 ml-4'/>
+        </div>
+        <Timeline />
         </div>
     );
 }
