@@ -108,6 +108,12 @@ export const jobs = [
 
 export const papers = [
   {
+    name: "GardenBench: A lightweight, daily evaluation of LLM capabilities",
+    authors: ["Benedict Cummins-Mburu", "Mariana Garcia Mejia", "Oscar Heath", "Sabrina Kreyzerman", "Ellie Murray", "Arusan Surendiran", "Rohan Alexander"],
+    img: `${import.meta.env.BASE_URL}papers/gardenbench.png`,
+    link: "https://arxiv.org/abs/2610.23866",
+  },
+  {
     name: "Correcting Mode Collapse in Silicon Sampling with Semantic Similarity Rating",
     authors: ["Oscar Heath", "Rohan Alexander"],
     img: `${import.meta.env.BASE_URL}papers/silicon-sampling.png`,
