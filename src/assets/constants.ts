@@ -76,21 +76,33 @@ export const jobs = [
     title: "R&D Associate",
     dates: "May 2026 - Aug 2026",
     img: `${import.meta.env.BASE_URL}ijf.png`,
-    blurb: "Research internship at the Investigative Journalism Foundation.",
+    blurb: `Led the development of a deep learning Entity Resolution pipeline to create the new **Paper Trail** IJF Database (https://theijf.org/paper-trail)
+    
+    - Combinined a fine-tuned BERT classifier with frontier LLMs to match entities pairwise, then used graph-based clustering to resolve entities into unique IDs. 
+    - Automated the pipeline to process new incoming data daily using AWS Batch, running across ~3 million records.
+    - Built a web interface to allow human reviewers to validate and correct the entity resolution results.`,
   },
   {
     company: "University of Toronto",
     title: "Research Assistant (Professor Alice Gao)",
     dates: "May 2025 - Feb 2026",
     img: `${import.meta.env.BASE_URL}uoft.jpg`,
-    blurb: "Research assistantship under Professor Alice Gao. Worked on 2 projects, including a paper on academic procrastination interventions.",
+    blurb: `Research assistantship under Professor Alice Gao. Worked on 2 projects:
+    
+    - Developed an ML pipeline for the UofT Spaces and Experiences team to screen room booking requests and flag ones requiring manual review. Selected as a Top Presenter at the 2025 Computer Science Undergraduate Summer Research Posters Showcase, and presented at ARIA 2025. 
+    - Co-authored a systematic literature review on academic procrastination interventions in computing higher education. Screened 300+ papers following PRISMA guidelines.`,
   },
   {
     company: "Taja Health Technologies",
     title: "Software Engineer Intern",
     dates: "May 2025 - Aug 2025",
     img: `${import.meta.env.BASE_URL}taja.jpg`,
-    blurb: "Software engineering internship at Taja Health Technologies.",
+    blurb: `Contributed to the development of a web application for Taja Health Technologies, an AI-first health tech startup treating patients with depression. 
+    
+    - Built a retrieval-augmented generation (RAG) pipeline using a vector database to store long-term memory
+    - Stored short-term memory and data streams in Redis
+    - Orchestrated asynchronous control flow using Kafka and Temporal
+    `,
   },
 ]
 
